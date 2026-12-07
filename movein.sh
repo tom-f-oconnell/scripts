@@ -84,6 +84,8 @@ PACKAGES+=(aptitude)
 # TODO maybe warn about / don't install the ssh server by default?
 # (or configure to disable it?)
 PACKAGES+=(openssh-server)
+# (for `tunnel` in dotfiles' bash_aliases, to reconnect a dropped one)
+PACKAGES+=(autossh)
 
 # NOTE: since 23.04, pip refuses to install outside a venv (PEP 668), `--user` included.
 PACKAGES+=(python3-pip python3-venv python3-dev python3-tk)
